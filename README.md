@@ -14,15 +14,21 @@ cd pecas-bot
 npm install
 ```
 ## Configuración
-Crear un archivo `.env` con `DISCORD_TOKEN = tu_token_aqui`. 
+Crear un archivo `.env` con `DISCORD_TOKEN = tu_token_aqui`
 > El token nunca se sube al repo y `.env` ya está en `.gitignore`
 ## Cómo iniciar el programa
 ```bash
 node --env-file=.env index.js
 ```
+## Desarrollo
+Revisar el código con ESLint antes de comitear:
+```bash
+npx eslint .
+```
 ## Estructura
 1. `index.js` - El programa.
 2. `.env` - El token (no se sube).
 3. `.gitignore` - Lo que Git ignora.
+4. `eslint.config.js` - Reglas de estilo y revisión del código.
 ## Estado
 Proyecto personal en desarrollo; por ahora solo presencia en línea.
